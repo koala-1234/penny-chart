@@ -7,7 +7,7 @@ Desktop charting app for Windows with an AI companion. This repository only dist
 
 [Windows 다운로드](../../releases/latest) · [Android 다운로드](../../releases/download/android-latest/Penny-Chart-Android.apk)
 
-**최신 버전 · Latest:** [PC v4.0.6](../../releases/tag/v4.0.6) (`Penny-Chart-Setup-4.0.6-x64.exe`)  
+**최신 버전 · Latest:** [PC v4.0.7](../../releases/tag/v4.0.7) (`Penny-Chart-Setup-4.0.7-x64.exe`)  
 **Android:** [APK 2.8.65 (릴리스 빌드)](../../releases/tag/android-v2.8.65) (`Penny-Chart-Android-2.8.65.apk`)
 
 ## 설치 · Install
