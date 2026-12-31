@@ -4,7 +4,7 @@
 # Usage: tools/vt-scan.sh <tag> [--no-edit]
 set -euo pipefail
 TAG="${1:?tag required}"; EDIT=1; [ "${2:-}" = "--no-edit" ] && EDIT=0
-REPO="${GITHUB_REPOSITORY:-koala-1234/penny-chart}"
+REPO="${SCAN_REPO:-${GITHUB_REPOSITORY:-koala-1234/penny-chart}}"
 : "${VT_API_KEY:?VT_API_KEY is not set}"
 VT=https://www.virustotal.com/api/v3
 BEGIN='<!-- virustotal:start -->'; END='<!-- virustotal:end -->'
